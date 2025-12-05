@@ -1,0 +1,3 @@
+from .YourPakage import router as YourPakage_router
+
+__all__ = ["YourPakage_router"]
