@@ -1,7 +1,8 @@
 .idea
 .vscode
+.gigaide
 .env
-*/__pycache__/*
+**/__pycache__
 /app_logs
 /postgresql
 /nginx/ssl
